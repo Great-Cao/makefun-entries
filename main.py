@@ -1,0 +1,1 @@
+print('Whisk 2c flour, 1T baking powder, 2T sugar, 1/2t salt, 1.75c buttermilk, 2 eggs, 3T melted butter till just lumpy; rest 10 min, fry medium till bubbles pop, flip once, finish with brown-butter maple.')
